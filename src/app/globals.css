@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+:root {
+  --tz-bg: #f4f6fa;
+  --tz-surface: #ffffff;
+  --tz-muted-bg: #f8fafc;
+  --tz-border: rgba(15, 23, 42, 0.085);
+  --tz-ink: #0f172a;
+  --tz-muted: #64748b;
+  --tz-cobalt: #2563eb;
+  --tz-cobalt-soft: rgba(37, 99, 235, 0.09);
+  --tz-emerald: #059669;
+  --tz-emerald-soft: rgba(5, 150, 105, 0.1);
+  --tz-rose: #e11d48;
+  --tz-rose-soft: rgba(225, 29, 72, 0.09);
+  --tz-amber: #d97706;
+  --tz-amber-soft: rgba(217, 119, 6, 0.12);
+}
+
+@layer base {
+  * {
+    border-color: var(--tz-border);
+  }
+  body {
+    font-family: var(--font-sans), system-ui, -apple-system, sans-serif;
+    background-color: var(--tz-bg);
+    color: var(--tz-ink);
+    background-image: radial-gradient(
+      ellipse 70% 42% at 50% -10%,
+      rgba(37, 99, 235, 0.07),
+      transparent 65%
+    );
+  }
+}
+
+.font-display {
+  font-family: var(--font-display), var(--font-sans), sans-serif;
+}
+
+.font-serif-editorial {
+  font-family: var(--font-serif), Georgia, serif;
+}
+
+.font-mono-tech {
+  font-family: var(--font-mono), ui-monospace, SFMono-Regular, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.tz-card {
+  background: var(--tz-surface);
+  border: 1px solid var(--tz-border);
+  border-radius: 16px;
+  box-shadow:
+    0 1px 2px rgba(15, 23, 42, 0.03),
+    0 10px 28px -12px rgba(15, 23, 42, 0.07);
+}
+
+.tz-btn {
+  border-radius: 10px;
+  transition: transform 140ms ease, box-shadow 140ms ease, background-color 140ms ease, border-color 140ms ease;
+}
+
+.tz-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px -4px rgba(15, 23, 42, 0.12);
+}
